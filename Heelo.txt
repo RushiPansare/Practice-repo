@@ -1,0 +1,84 @@
+
+{
+    "products": [
+        {
+            "product_id": 101,
+            "product_name": "Samsung Galaxy S24",
+            "brand": "Samsung",
+            "category": "Electronics",
+            "price": 74999.99,
+            "discount": 10,
+            "stock": 25,
+            "available": true,
+            "colors": ["Black", "Blue", "Silver"],
+            "specifications": {
+                "ram": "8GB",
+                "storage": "256GB",
+                "battery": "4000mAh",
+                "screen_size": 6.2
+            },
+            "rating": 4.5,
+            "reviews_count": 120,
+            "manufacturing_date": "2026-01-15"
+        },
+        {
+            "product_id": 102,
+            "product_name": "Dell Inspiron Laptop",
+            "brand": "Dell",
+            "category": "Computers",
+            "price": 58999.00,
+            "discount": 15,
+            "stock": 12,
+            "available": true,
+            "colors": ["Silver", "Grey"],
+            "specifications": {
+                "ram": "16GB",
+                "storage": "512GB SSD",
+                "processor": "Intel Core i5",
+                "screen_size": 15.6
+            },
+            "rating": 4.2,
+            "reviews_count": 85,
+            "manufacturing_date": "2026-02-10"
+        },
+        {
+            "product_id": 103,
+            "product_name": "Boat Wireless Headphones",
+            "brand": "Boat",
+            "category": "Accessories",
+            "price": 2499.00,
+            "discount": 20,
+            "stock": 0,
+            "available": false,
+            "colors": ["Red", "Black"],
+            "specifications": {
+                "battery": "40 Hours",
+                "connectivity": "Bluetooth 5.3",
+                "water_resistant": true
+            },
+            "rating": 4.0,
+            "reviews_count": 210,
+            "manufacturing_date": "2025-12-20"
+        },
+        {
+            "product_id": 104,
+            "product_name": "Apple iPad Air",
+            "brand": "Apple",
+            "category": "Electronics",
+            "price": 59900.00,
+            "discount": 5,
+            "stock": 8,
+            "available": true,
+            "colors": ["Blue", "Purple"],
+            "specifications": {
+                "ram": "8GB",
+                "storage": "128GB",
+                "processor": "M3",
+                "screen_size": 11.0
+            },
+            "rating": 4.8,
+            "reviews_count": 150,
+            "manufacturing_date": "2026-03-05"
+        }
+    ]
+}
